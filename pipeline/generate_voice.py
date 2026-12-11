@@ -58,7 +58,6 @@ def synthesize(voice, text: str, output: Path, length_scale: float) -> float:
         length_scale=length_scale,
         sentence_silence=0.55,
         noise_scale=0.72,
-        noise_w=0.85,
     )
     with wave.open(str(temp), "wb") as wav_file:
         voice.synthesize_wav(text, wav_file, syn_config=config)
