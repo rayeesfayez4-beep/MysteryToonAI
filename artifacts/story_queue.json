@@ -37,41 +37,82 @@
       "note": "Template-based MVP. Connect an approved local/free model before calling this AI-generated."
     },
     {
-      "id": "58e52371a4",
+      "id": "73fe6f4594",
       "date_utc": "2026-12-11",
-      "created_at": "2026-12-11T06:36:09+00:00",
-      "title": "صدای قدم‌ها در طبقه بالا",
-      "hook": "آن‌ها در خانه‌ای یک‌طبقه زندگی می‌کردند؛ پس صدای قدم‌ها از کجا می‌آمد؟",
-      "story": "خانواده‌ای به خانه‌ای کوچک نقل مکان کرد. هر شب صدای قدم‌ها از سقف شنیده می‌شد. پدر گفت شاید شاخه‌های درخت باشد. اما یک شب، صدای کشیده‌شدن صندلی آمد. صبح، روی سقف اتاق کودک رد پاهایی از گرد و خاک دیده می‌شد؛ رد پاهایی که از داخل سقف شروع می‌شد و کنار تخت پایان می‌یافت.",
-      "ending": "چه چیزی بالای سقف پنهان شده بود؟",
+      "created_at": "2026-12-11T15:28:36+00:00",
+      "title": "خانه‌ای که نفس می‌کشید",
+      "character": "دختری به نام لیلا با موهای تیره، ژاکت زرشکی و چراغ‌قوه کوچک",
       "language": "fa-AF",
-      "status": "story-package-draft",
-      "note": "Template-based MVP. Connect an approved local/free model before calling this AI-generated."
-    },
-    {
-      "id": "b62e12b81a",
-      "date_utc": "2026-12-11",
-      "created_at": "2026-12-11T06:36:09+00:00",
-      "title": "اتاقی که در نقشه نبود",
-      "hook": "در هتل، اتاق شماره ۱۲ هیچ‌وقت در نقشه وجود نداشت...",
-      "story": "مسافری خسته وارد هتلی قدیمی شد. کارمند پذیرش کلید اتاق ۱۲ را به او داد، اما در نقشه راهرو فقط اتاق‌های ۱۰ و ۱۱ و ۱۳ دیده می‌شد. نیمه‌شب، صدای قدم‌هایی از پشت دیوار آمد. مسافر کلید را چرخاند و دری باریک ظاهر شد. پشت آن اتاقی بود با همان چمدان، همان لباس و تصویری از خودش که روی تخت خوابیده بود.",
-      "ending": "آیا او قبلاً در آن اتاق بوده بود؟",
-      "language": "fa-AF",
-      "status": "story-package-draft",
-      "note": "Template-based MVP. Connect an approved local/free model before calling this AI-generated."
-    },
-    {
-      "id": "314c78f7ba",
-      "date_utc": "2026-12-11",
-      "created_at": "2026-12-11T06:36:09+00:00",
-      "title": "تماس از شماره خاموش",
-      "hook": "گوشی خاموششده‌ی مرد، هر شب رأس ساعت سه زنگ می‌خورد...",
-      "story": "امیر تلفن قدیمی پدرش را در کشوی میز پیدا کرد. گوشی سال‌ها خاموش بود و سیم‌کارت نداشت. اما همان شب، رأس ساعت سه، زنگ خورد. امیر با ترس پاسخ داد. صدای پدرش را شنید که گفت: «به زیرزمین نرو.» تماس قطع شد. چند دقیقه بعد، از زیرزمین صدای سه ضربه آمد. امیر به در نگاه کرد؛ دستگیره آرام‌آرام پایین می‌رفت.",
-      "ending": "چه کسی پشت در زیرزمین بود؟",
-      "language": "fa-AF",
-      "status": "story-package-draft",
-      "note": "Template-based MVP. Connect an approved local/free model before calling this AI-generated."
+      "status": "ready-for-production",
+      "parts": [
+        {
+          "id": "73fe6f4594-p1",
+          "part_number": 1,
+          "title": "صدای زیرزمین",
+          "hook": "هر شب خانه نفس می‌کشید؛ و لیلا تنها کسی بود که آن را می‌شنید.",
+          "narration": "لیلا به خانه مادربزرگش برگشته بود؛ خانه‌ای که سال‌ها بسته مانده بود. شب اول، صدایی شبیه نفس عمیق از زیرزمین شنید. فکر کرد باد از پنجره می‌آید، اما پرده‌ها تکان نمی‌خوردند. صبح، روی در زیرزمین خط‌های تازه‌ای دید؛ انگار کسی از داخل با ناخن خراشیده باشد. همسایه پیر گفت آن در را هرگز باز نکن. لیلا پرسید چرا. پیرمرد فقط به پنجره طبقه بالا نگاه کرد و گفت: چون چیزی که آن پایین است، صدای تو را یاد گرفته.",
+          "cliffhanger": "آن شب، از زیرزمین صدای مادر لیلا آمد؛ مادری که سال‌ها پیش مرده بود.",
+          "image_prompts": [
+            "establishing wide shot showing the location and atmosphere. Story beat: لیلا به خانه مادربزرگش برگشته بود؛ خانه‌ای که سال‌ها بسته مانده بود.. Episode: صدای زیرزمین. Main character appearance must remain identical: دختری به نام لیلا با موهای تیره، ژاکت زرشکی و چراغ‌قوه کوچک. Persian supernatural mystery atmosphere, coherent realistic 3D animated film still, vertical portrait composition, cinematic lighting, no text, no letters, no logo.",
+            "medium shot of the main character entering or exploring the scene. Story beat: شب اول، صدایی شبیه نفس عمیق از زیرزمین شنید.. Episode: صدای زیرزمین. Main character appearance must remain identical: دختری به نام لیلا با موهای تیره، ژاکت زرشکی و چراغ‌قوه کوچک. Persian supernatural mystery atmosphere, coherent realistic 3D animated film still, vertical portrait composition, cinematic lighting, no text, no letters, no logo.",
+            "close-up of the character's worried expression. Story beat: فکر کرد باد از پنجره می‌آید، اما پرده‌ها تکان نمی‌خوردند.. Episode: صدای زیرزمین. Main character appearance must remain identical: دختری به نام لیلا با موهای تیره، ژاکت زرشکی و چراغ‌قوه کوچک. Persian supernatural mystery atmosphere, coherent realistic 3D animated film still, vertical portrait composition, cinematic lighting, no text, no letters, no logo.",
+            "important story object shown clearly in cinematic close-up. Story beat: صبح، روی در زیرزمین خط‌های تازه‌ای دید؛ انگار کسی از داخل با ناخن خراشیده باشد.. Episode: صدای زیرزمین. Main character appearance must remain identical: دختری به نام لیلا با موهای تیره، ژاکت زرشکی و چراغ‌قوه کوچک. Persian supernatural mystery atmosphere, coherent realistic 3D animated film still, vertical portrait composition, cinematic lighting, no text, no letters, no logo.",
+            "over-the-shoulder view toward the mysterious location. Story beat: همسایه پیر گفت آن در را هرگز باز نکن.. Episode: صدای زیرزمین. Main character appearance must remain identical: دختری به نام لیلا با موهای تیره، ژاکت زرشکی و چراغ‌قوه کوچک. Persian supernatural mystery atmosphere, coherent realistic 3D animated film still, vertical portrait composition, cinematic lighting, no text, no letters, no logo.",
+            "low-angle view emphasizing the unsettling environment. Story beat: لیلا پرسید چرا.. Episode: صدای زیرزمین. Main character appearance must remain identical: دختری به نام لیلا با موهای تیره، ژاکت زرشکی و چراغ‌قوه کوچک. Persian supernatural mystery atmosphere, coherent realistic 3D animated film still, vertical portrait composition, cinematic lighting, no text, no letters, no logo.",
+            "subtle supernatural clue appearing in the background. Story beat: پیرمرد فقط به پنجره طبقه بالا نگاه کرد و گفت: چون چیزی که آن پایین است، صدای تو را یاد گرفته.. Episode: صدای زیرزمین. Main character appearance must remain identical: دختری به نام لیلا با موهای تیره، ژاکت زرشکی و چراغ‌قوه کوچک. Persian supernatural mystery atmosphere, coherent realistic 3D animated film still, vertical portrait composition, cinematic lighting, no text, no letters, no logo.",
+            "the character reacting to a strange sound or discovery. Story beat: پیرمرد فقط به پنجره طبقه بالا نگاه کرد و گفت: چون چیزی که آن پایین است، صدای تو را یاد گرفته.. Episode: صدای زیرزمین. Main character appearance must remain identical: دختری به نام لیلا با موهای تیره، ژاکت زرشکی و چراغ‌قوه کوچک. Persian supernatural mystery atmosphere, coherent realistic 3D animated film still, vertical portrait composition, cinematic lighting, no text, no letters, no logo.",
+            "dramatic reveal connected to the episode's cliffhanger. Story beat: پیرمرد فقط به پنجره طبقه بالا نگاه کرد و گفت: چون چیزی که آن پایین است، صدای تو را یاد گرفته.. Episode: صدای زیرزمین. Main character appearance must remain identical: دختری به نام لیلا با موهای تیره، ژاکت زرشکی و چراغ‌قوه کوچک. Persian supernatural mystery atmosphere, coherent realistic 3D animated film still, vertical portrait composition, cinematic lighting, no text, no letters, no logo.",
+            "final suspenseful cinematic frame that leads into the next episode. Story beat: پیرمرد فقط به پنجره طبقه بالا نگاه کرد و گفت: چون چیزی که آن پایین است، صدای تو را یاد گرفته.. Episode: صدای زیرزمین. Main character appearance must remain identical: دختری به نام لیلا با موهای تیره، ژاکت زرشکی و چراغ‌قوه کوچک. Persian supernatural mystery atmosphere, coherent realistic 3D animated film still, vertical portrait composition, cinematic lighting, no text, no letters, no logo."
+          ],
+          "target_duration_seconds": 45,
+          "status": "ready-for-production"
+        },
+        {
+          "id": "73fe6f4594-p2",
+          "part_number": 2,
+          "title": "اتاق بدون پنجره",
+          "hook": "پشت در زیرزمین، پله‌ها به اتاقی می‌رسید که در نقشه خانه نبود.",
+          "narration": "لیلا چراغ‌قوه را برداشت و قفل زنگ‌زده را باز کرد. پله‌ها به اتاقی کوچک می‌رسیدند؛ اتاقی بدون پنجره و با دیوارهایی پوشیده از عکس. در همه عکس‌ها، لیلا دیده می‌شد؛ از کودکی تا همین هفته. وسط اتاق، ضبط‌صوتی قدیمی روشن شد. صدای خودش از آن پخش می‌شد: اگر این را می‌شنوی، پشت سرت را نگاه نکن. لیلا خشک شد. نور چراغ‌قوه لرزید و روی دیوار، سایه‌ای بلندتر از قد انسان افتاد. او صدای قدم‌هایی را پشت سرش شنید، اما چیزی در اتاق نبود.",
+          "cliffhanger": "صدای ضبط‌صوت دوباره گفت: من نگفتم چیزی را که پشت سرت است، نبینی.",
+          "image_prompts": [
+            "establishing wide shot showing the location and atmosphere. Story beat: لیلا چراغ‌قوه را برداشت و قفل زنگ‌زده را باز کرد.. Episode: اتاق بدون پنجره. Main character appearance must remain identical: دختری به نام لیلا با موهای تیره، ژاکت زرشکی و چراغ‌قوه کوچک. Persian supernatural mystery atmosphere, coherent realistic 3D animated film still, vertical portrait composition, cinematic lighting, no text, no letters, no logo.",
+            "medium shot of the main character entering or exploring the scene. Story beat: پله‌ها به اتاقی کوچک می‌رسیدند؛ اتاقی بدون پنجره و با دیوارهایی پوشیده از عکس.. Episode: اتاق بدون پنجره. Main character appearance must remain identical: دختری به نام لیلا با موهای تیره، ژاکت زرشکی و چراغ‌قوه کوچک. Persian supernatural mystery atmosphere, coherent realistic 3D animated film still, vertical portrait composition, cinematic lighting, no text, no letters, no logo.",
+            "close-up of the character's worried expression. Story beat: در همه عکس‌ها، لیلا دیده می‌شد؛ از کودکی تا همین هفته.. Episode: اتاق بدون پنجره. Main character appearance must remain identical: دختری به نام لیلا با موهای تیره، ژاکت زرشکی و چراغ‌قوه کوچک. Persian supernatural mystery atmosphere, coherent realistic 3D animated film still, vertical portrait composition, cinematic lighting, no text, no letters, no logo.",
+            "important story object shown clearly in cinematic close-up. Story beat: وسط اتاق، ضبط‌صوتی قدیمی روشن شد.. Episode: اتاق بدون پنجره. Main character appearance must remain identical: دختری به نام لیلا با موهای تیره، ژاکت زرشکی و چراغ‌قوه کوچک. Persian supernatural mystery atmosphere, coherent realistic 3D animated film still, vertical portrait composition, cinematic lighting, no text, no letters, no logo.",
+            "over-the-shoulder view toward the mysterious location. Story beat: صدای خودش از آن پخش می‌شد: اگر این را می‌شنوی، پشت سرت را نگاه نکن.. Episode: اتاق بدون پنجره. Main character appearance must remain identical: دختری به نام لیلا با موهای تیره، ژاکت زرشکی و چراغ‌قوه کوچک. Persian supernatural mystery atmosphere, coherent realistic 3D animated film still, vertical portrait composition, cinematic lighting, no text, no letters, no logo.",
+            "low-angle view emphasizing the unsettling environment. Story beat: لیلا خشک شد.. Episode: اتاق بدون پنجره. Main character appearance must remain identical: دختری به نام لیلا با موهای تیره، ژاکت زرشکی و چراغ‌قوه کوچک. Persian supernatural mystery atmosphere, coherent realistic 3D animated film still, vertical portrait composition, cinematic lighting, no text, no letters, no logo.",
+            "subtle supernatural clue appearing in the background. Story beat: نور چراغ‌قوه لرزید و روی دیوار، سایه‌ای بلندتر از قد انسان افتاد.. Episode: اتاق بدون پنجره. Main character appearance must remain identical: دختری به نام لیلا با موهای تیره، ژاکت زرشکی و چراغ‌قوه کوچک. Persian supernatural mystery atmosphere, coherent realistic 3D animated film still, vertical portrait composition, cinematic lighting, no text, no letters, no logo.",
+            "the character reacting to a strange sound or discovery. Story beat: او صدای قدم‌هایی را پشت سرش شنید، اما چیزی در اتاق نبود.. Episode: اتاق بدون پنجره. Main character appearance must remain identical: دختری به نام لیلا با موهای تیره، ژاکت زرشکی و چراغ‌قوه کوچک. Persian supernatural mystery atmosphere, coherent realistic 3D animated film still, vertical portrait composition, cinematic lighting, no text, no letters, no logo.",
+            "dramatic reveal connected to the episode's cliffhanger. Story beat: او صدای قدم‌هایی را پشت سرش شنید، اما چیزی در اتاق نبود.. Episode: اتاق بدون پنجره. Main character appearance must remain identical: دختری به نام لیلا با موهای تیره، ژاکت زرشکی و چراغ‌قوه کوچک. Persian supernatural mystery atmosphere, coherent realistic 3D animated film still, vertical portrait composition, cinematic lighting, no text, no letters, no logo.",
+            "final suspenseful cinematic frame that leads into the next episode. Story beat: او صدای قدم‌هایی را پشت سرش شنید، اما چیزی در اتاق نبود.. Episode: اتاق بدون پنجره. Main character appearance must remain identical: دختری به نام لیلا با موهای تیره، ژاکت زرشکی و چراغ‌قوه کوچک. Persian supernatural mystery atmosphere, coherent realistic 3D animated film still, vertical portrait composition, cinematic lighting, no text, no letters, no logo."
+          ],
+          "target_duration_seconds": 45,
+          "status": "ready-for-production"
+        },
+        {
+          "id": "73fe6f4594-p3",
+          "part_number": 3,
+          "title": "نفس آخر",
+          "hook": "لیلا فهمید خانه صدای آدم‌ها را تقلید نمی‌کند؛ آن‌ها را نگه می‌دارد.",
+          "narration": "لیلا به سمت پله‌ها دوید، اما راه خروج ناپدید شده بود. دیوارها آرام بالا و پایین می‌رفتند؛ درست مثل سینه‌ای که نفس می‌کشد. از میان عکس‌ها صدای مادربزرگش بلند شد و گفت: یکی باید جای من بماند. لیلا چراغ‌قوه را به زمین انداخت و آینه کوچک داخل کیفش را روبه‌روی دیوار گرفت. سایه در آینه دیده نمی‌شد. او آینه را شکست. صدای نفس خانه قطع شد و دری باریک باز شد. لیلا بیرون دوید و تا صبح به عقب نگاه نکرد.",
+          "cliffhanger": "صبح، روی گوشی‌اش عکسی تازه ظاهر شد؛ لیلا داخل همان زیرزمین بود.",
+          "image_prompts": [
+            "establishing wide shot showing the location and atmosphere. Story beat: لیلا به سمت پله‌ها دوید، اما راه خروج ناپدید شده بود.. Episode: نفس آخر. Main character appearance must remain identical: دختری به نام لیلا با موهای تیره، ژاکت زرشکی و چراغ‌قوه کوچک. Persian supernatural mystery atmosphere, coherent realistic 3D animated film still, vertical portrait composition, cinematic lighting, no text, no letters, no logo.",
+            "medium shot of the main character entering or exploring the scene. Story beat: دیوارها آرام بالا و پایین می‌رفتند؛ درست مثل سینه‌ای که نفس می‌کشد.. Episode: نفس آخر. Main character appearance must remain identical: دختری به نام لیلا با موهای تیره، ژاکت زرشکی و چراغ‌قوه کوچک. Persian supernatural mystery atmosphere, coherent realistic 3D animated film still, vertical portrait composition, cinematic lighting, no text, no letters, no logo.",
+            "close-up of the character's worried expression. Story beat: از میان عکس‌ها صدای مادربزرگش بلند شد و گفت: یکی باید جای من بماند.. Episode: نفس آخر. Main character appearance must remain identical: دختری به نام لیلا با موهای تیره، ژاکت زرشکی و چراغ‌قوه کوچک. Persian supernatural mystery atmosphere, coherent realistic 3D animated film still, vertical portrait composition, cinematic lighting, no text, no letters, no logo.",
+            "important story object shown clearly in cinematic close-up. Story beat: لیلا چراغ‌قوه را به زمین انداخت و آینه کوچک داخل کیفش را روبه‌روی دیوار گرفت.. Episode: نفس آخر. Main character appearance must remain identical: دختری به نام لیلا با موهای تیره، ژاکت زرشکی و چراغ‌قوه کوچک. Persian supernatural mystery atmosphere, coherent realistic 3D animated film still, vertical portrait composition, cinematic lighting, no text, no letters, no logo.",
+            "over-the-shoulder view toward the mysterious location. Story beat: سایه در آینه دیده نمی‌شد.. Episode: نفس آخر. Main character appearance must remain identical: دختری به نام لیلا با موهای تیره، ژاکت زرشکی و چراغ‌قوه کوچک. Persian supernatural mystery atmosphere, coherent realistic 3D animated film still, vertical portrait composition, cinematic lighting, no text, no letters, no logo.",
+            "low-angle view emphasizing the unsettling environment. Story beat: او آینه را شکست.. Episode: نفس آخر. Main character appearance must remain identical: دختری به نام لیلا با موهای تیره، ژاکت زرشکی و چراغ‌قوه کوچک. Persian supernatural mystery atmosphere, coherent realistic 3D animated film still, vertical portrait composition, cinematic lighting, no text, no letters, no logo.",
+            "subtle supernatural clue appearing in the background. Story beat: صدای نفس خانه قطع شد و دری باریک باز شد.. Episode: نفس آخر. Main character appearance must remain identical: دختری به نام لیلا با موهای تیره، ژاکت زرشکی و چراغ‌قوه کوچک. Persian supernatural mystery atmosphere, coherent realistic 3D animated film still, vertical portrait composition, cinematic lighting, no text, no letters, no logo.",
+            "the character reacting to a strange sound or discovery. Story beat: لیلا بیرون دوید و تا صبح به عقب نگاه نکرد.. Episode: نفس آخر. Main character appearance must remain identical: دختری به نام لیلا با موهای تیره، ژاکت زرشکی و چراغ‌قوه کوچک. Persian supernatural mystery atmosphere, coherent realistic 3D animated film still, vertical portrait composition, cinematic lighting, no text, no letters, no logo.",
+            "dramatic reveal connected to the episode's cliffhanger. Story beat: لیلا بیرون دوید و تا صبح به عقب نگاه نکرد.. Episode: نفس آخر. Main character appearance must remain identical: دختری به نام لیلا با موهای تیره، ژاکت زرشکی و چراغ‌قوه کوچک. Persian supernatural mystery atmosphere, coherent realistic 3D animated film still, vertical portrait composition, cinematic lighting, no text, no letters, no logo.",
+            "final suspenseful cinematic frame that leads into the next episode. Story beat: لیلا بیرون دوید و تا صبح به عقب نگاه نکرد.. Episode: نفس آخر. Main character appearance must remain identical: دختری به نام لیلا با موهای تیره، ژاکت زرشکی و چراغ‌قوه کوچک. Persian supernatural mystery atmosphere, coherent realistic 3D animated film still, vertical portrait composition, cinematic lighting, no text, no letters, no logo."
+          ],
+          "target_duration_seconds": 45,
+          "status": "ready-for-production"
+        }
+      ]
     }
   ],
-  "notice": "Story packages generated. Animation, voice, subtitles, and publishing are separate next-stage integrations."
+  "notice": "One connected Persian mystery story per UTC day; three continuous episodes; ten images per episode."
 }
