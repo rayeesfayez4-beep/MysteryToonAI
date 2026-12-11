@@ -9,46 +9,37 @@ import urllib.request
 import wave
 
 from pathlib import Path
-from datetime import datetime, timezone
 
-
-# --------------------------------------------------
-# PROJECT PATHS
-# --------------------------------------------------
 
 ROOT = Path(__file__).resolve().parents[1]
 
 STORY_FILE = ROOT / "artifacts" / "story_queue.json"
-MODEL_DIR = ROOT / "models" / "mana_persian"
 
-MODEL_FILE = MODEL_DIR / "fa_IR-mana-medium.onnx"
-CONFIG_FILE = MODEL_DIR / "fa_IR-mana-medium.onnx.json"
+MODEL_DIR = ROOT / "models" / "ganji_persian"
+MODEL_FILE = MODEL_DIR / "fa_IR-ganji-medium.onnx"
+CONFIG_FILE = MODEL_DIR / "fa_IR-ganji-medium.onnx.json"
 
 OUTPUT_DIR = ROOT / "artifacts" / "audio"
 
-# --------------------------------------------------
-# MANA PERSIAN MALE VOICE
-# --------------------------------------------------
-
 MODEL_URL = (
-    "https://huggingface.co/MahtaFetrat/"
-    "Mana-Persian-Piper/resolve/main/"
-    "fa_IR-mana-medium.onnx"
+    "https://huggingface.co/rhasspy/piper-voices/"
+    "resolve/main/fa/fa_IR/ganji/medium/"
+    "fa_IR-ganji-medium.onnx"
 )
 
 CONFIG_URL = (
-    "https://huggingface.co/MahtaFetrat/"
-    "Mana-Persian-Piper/resolve/main/"
-    "fa_IR-mana-medium.onnx.json"
+    "https://huggingface.co/rhasspy/piper-voices/"
+    "resolve/main/fa/fa_IR/ganji/medium/"
+    "fa_IR-ganji-medium.onnx.json"
 )
 
 MODEL_SHA256 = (
-    "e390c0e74ba71fd97c49ba662ee0c6e1724b462ba2d4561698af4f564840f126"
+    "6a98504bb77dc2fd3a863c977d37e67a"
+    "6a525fdf661917385d569a3ff78e6cae"
 )
 
-# --------------------------------------------------
-# DOWNLOAD MODEL
-# --------------------------------------------------
+CONFIG_MD5 = "717462455e6abf8a4b8ea2365faaa41c"
+
 
 def download_file(url: str, destination: Path) -> None:
     destination.parent.mkdir(parents=True, exist_ok=True)
@@ -57,9 +48,11 @@ def download_file(url: str, destination: Path) -> None:
         print(f"Already downloaded: {destination.name}")
         return
 
-    temporary = destination.with_suffix(destination.suffix + ".part")
+    temporary = destination.with_suffix(
+        destination.suffix + ".part"
+    )
 
-    print(f"Downloading: {destination.name}")
+    print(f"Downloading {destination.name}...")
 
     request = urllib.request.Request(
         url,
@@ -67,7 +60,7 @@ def download_file(url: str, destination: Path) -> None:
     )
 
     try:
-        with urllib.request.urlopen(request, timeout=120) as response:
+        with urllib.request.urlopen(request, timeout=180) as response:
             with temporary.open("wb") as output:
                 while True:
                     chunk = response.read(1024 * 1024)
@@ -81,93 +74,53 @@ def download_file(url: str, destination: Path) -> None:
         temporary.unlink(missing_ok=True)
         raise
 
-    print(f"Downloaded: {destination.name}")
 
+def verify_file(path: Path, algorithm: str, expected: str) -> None:
+    digest = hashlib.new(algorithm)
 
-def verify_model() -> None:
-    print("Checking voice model integrity...")
-
-    sha256 = hashlib.sha256()
-
-    with MODEL_FILE.open("rb") as file:
+    with path.open("rb") as file:
         for chunk in iter(lambda: file.read(1024 * 1024), b""):
-            sha256.update(chunk)
+            digest.update(chunk)
 
-    actual_hash = sha256.hexdigest()
+    actual = digest.hexdigest()
 
-    if actual_hash != MODEL_SHA256:
-        MODEL_FILE.unlink(missing_ok=True)
+    if actual.lower() != expected.lower():
+        path.unlink(missing_ok=True)
         raise RuntimeError(
-            "Voice model checksum does not match. "
-            "The downloaded file was rejected."
+            f"Checksum verification failed: {path.name}"
         )
 
-    print("Voice model verified successfully.")
+    print(f"Verified: {path.name}")
 
 
 def prepare_model() -> None:
-    MODEL_DIR.mkdir(parents=True, exist_ok=True)
-
     download_file(MODEL_URL, MODEL_FILE)
     download_file(CONFIG_URL, CONFIG_FILE)
 
-    verify_model()
+    verify_file(MODEL_FILE, "sha256", MODEL_SHA256)
+    verify_file(CONFIG_FILE, "md5", CONFIG_MD5)
 
-
-# --------------------------------------------------
-# LOAD PIPER ENGINE
-# --------------------------------------------------
 
 def load_voice():
-    try:
-        from piper_tts import PiperVoice
+    from piper_tts import PiperVoice
 
-    except ImportError as error:
-        raise RuntimeError(
-            "Piper is not installed. Run: pip install piper-tts"
-        ) from error
+    print("Loading Ganji Persian male voice...")
 
-    print("Loading Mana Persian male voice...")
+    voice = PiperVoice.load(str(MODEL_FILE))
 
-    voice = PiperVoice.load(
-        str(MODEL_FILE),
-        config_path=str(CONFIG_FILE)
-    )
-
-    print("Voice engine is ready.")
+    print("Ganji voice is ready.")
 
     return voice
 
 
-# --------------------------------------------------
-# STORY TEXT
-# --------------------------------------------------
+def clean_text(value) -> str:
+    text = str(value or "").strip()
 
-def clean_text(text: str) -> str:
-    text = str(text or "").strip()
-
-    # Remove excessive blank lines.
     while "\n\n\n" in text:
         text = text.replace("\n\n\n", "\n\n")
 
     return text
 
-
-def build_story_text(item: dict) -> str:
-    hook = clean_text(item.get("hook", ""))
-    story = clean_text(item.get("story", ""))
-    ending = clean_text(item.get("ending", ""))
-
-    parts = [
-        part for part in [hook, story, ending] if part
-    ]
-
-    return "\n\n".join(parts)
-
-
-# --------------------------------------------------
-# GENERATE AUDIO
-# --------------------------------------------------
 
 def safe_filename(value: str) -> str:
     result = "".join(
@@ -176,6 +129,18 @@ def safe_filename(value: str) -> str:
     )
 
     return result[:80] or "mystery_story"
+
+
+def build_story_text(item: dict) -> str:
+    parts = []
+
+    for field in ("hook", "story", "ending"):
+        value = clean_text(item.get(field, ""))
+
+        if value:
+            parts.append(value)
+
+    return "\n\n".join(parts)
 
 
 def generate_audio(
@@ -189,35 +154,29 @@ def generate_audio(
 
     output_path.parent.mkdir(parents=True, exist_ok=True)
 
-    # Slightly slower narration for suspense.
-    synthesis_settings = SynthesisConfig(
+    config = SynthesisConfig(
         length_scale=length_scale,
-        sentence_silence=0.35
+        sentence_silence=0.4
     )
 
-    print(f"Generating: {output_path.name}")
+    print(f"Generating audio: {output_path.name}")
 
     with wave.open(str(output_path), "wb") as wav_file:
         voice.synthesize_wav(
             text,
             wav_file,
-            syn_config=synthesis_settings
+            syn_config=config
         )
 
     if not output_path.exists() or output_path.stat().st_size < 1000:
         output_path.unlink(missing_ok=True)
-        raise RuntimeError("Audio generation failed or output is empty.")
+        raise RuntimeError("Generated audio is empty or invalid.")
 
     with wave.open(str(output_path), "rb") as wav_file:
         duration = wav_file.getnframes() / wav_file.getframerate()
 
-    print(f"Audio created successfully: {output_path}")
-    print(f"Duration: {duration:.1f} seconds")
+    print(f"Audio completed: {duration:.1f} seconds")
 
-
-# --------------------------------------------------
-# LOAD STORIES
-# --------------------------------------------------
 
 def load_stories() -> list:
     if not STORY_FILE.exists():
@@ -228,89 +187,67 @@ def load_stories() -> list:
     with STORY_FILE.open("r", encoding="utf-8") as file:
         data = json.load(file)
 
+    if not isinstance(data, dict):
+        raise ValueError("Invalid story queue format.")
+
     items = data.get("items", [])
 
     if not isinstance(items, list):
-        raise ValueError("The story_queue.json items field is invalid.")
+        raise ValueError("Story queue items must be a list.")
 
     return items
 
 
-# --------------------------------------------------
-# MAIN
-# --------------------------------------------------
-
 def main() -> int:
 
     parser = argparse.ArgumentParser(
-        description="MysteryToon AI Persian male voice generator"
+        description="MysteryToon AI - Ganji Persian Male Voice"
     )
 
-    selection = parser.add_mutually_exclusive_group(required=True)
+    group = parser.add_mutually_exclusive_group(required=True)
 
-    selection.add_argument(
-        "--id",
-        help="Generate audio for one story ID"
-    )
-
-    selection.add_argument(
-        "--all",
-        action="store_true",
-        help="Generate audio for all stories"
-    )
-
-    selection.add_argument(
-        "--text",
-        help="Convert custom text into speech"
-    )
-
-    selection.add_argument(
-        "--text-file",
-        help="Read custom Persian text from a text file"
-    )
+    group.add_argument("--id", help="Generate one story by ID")
+    group.add_argument("--all", action="store_true")
+    group.add_argument("--text", help="Convert custom text")
+    group.add_argument("--text-file", help="Convert a UTF-8 text file")
 
     parser.add_argument(
         "--length-scale",
         type=float,
-        default=1.08,
-        help="Speech speed: higher means slower. Default: 1.08"
+        default=1.08
     )
 
     parser.add_argument(
         "--output-dir",
-        default=str(OUTPUT_DIR),
-        help="Audio output directory"
+        default=str(OUTPUT_DIR)
     )
 
     args = parser.parse_args()
 
     if not 0.7 <= args.length_scale <= 2.0:
-        parser.error("--length-scale must be between 0.7 and 2.0")
+        parser.error("length-scale must be between 0.7 and 2.0")
 
     output_dir = Path(args.output_dir)
     output_dir.mkdir(parents=True, exist_ok=True)
 
     try:
-        # Prepare model and voice.
         prepare_model()
         voice = load_voice()
 
-        # Custom text mode.
         if args.text is not None or args.text_file:
 
             if args.text_file:
-                text = Path(args.text_file).read_text(
-                    encoding="utf-8"
+                source = Path(args.text_file)
+                text = clean_text(
+                    source.read_text(encoding="utf-8")
                 )
-                filename = Path(args.text_file).stem
+                filename = source.stem
             else:
-                text = args.text
+                text = clean_text(args.text)
                 filename = "custom_story"
 
-            text = clean_text(text)
-
             if not text:
-                raise ValueError("No text was provided.")
+                raise ValueError("No text provided.")
 
             generate_audio(
                 voice,
@@ -321,7 +258,6 @@ def main() -> int:
 
             return 0
 
-        # Story queue mode.
         stories = load_stories()
 
         if args.id:
@@ -331,16 +267,10 @@ def main() -> int:
             ]
 
             if not selected:
-                raise ValueError(
-                    f"Story ID not found: {args.id}"
-                )
+                raise ValueError(f"Story ID not found: {args.id}")
 
         else:
             selected = stories
-
-        if not selected:
-            print("No stories found.")
-            return 0
 
         generated = 0
 
@@ -358,9 +288,9 @@ def main() -> int:
 
             output_path = output_dir / f"{story_id}.wav"
 
+            # Regenerate with the selected Ganji voice.
             if output_path.exists():
-                print(f"Already exists, skipping: {output_path.name}")
-                continue
+                output_path.unlink()
 
             generate_audio(
                 voice,
@@ -372,9 +302,9 @@ def main() -> int:
             generated += 1
 
         print("--------------------------------")
-        print(f"Audio files generated: {generated}")
-        print(f"Output folder: {output_dir}")
-        print("MysteryToon AI voice task completed.")
+        print(f"Voice: Ganji Persian Male")
+        print(f"Generated files: {generated}")
+        print(f"Output: {output_dir}")
 
         return 0
 
