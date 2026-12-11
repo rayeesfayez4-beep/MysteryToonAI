@@ -1,10 +1,9 @@
 
-name: MysteryToon daily stories and voice
+name: MysteryToon daily stories, voice and images
 
 on:
   workflow_dispatch:
   schedule:
-    # 10:00 Afghanistan time (UTC+4:30)
     - cron: "30 5 * * *"
 
 permissions:
@@ -44,10 +43,24 @@ jobs:
       - name: Generate Persian male voice
         run: python pipeline/generate_voice.py --all
 
+      - name: Generate mystery story images
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: python pipeline/generate_images.py --all
+
       - name: Upload voice files
         uses: actions/upload-artifact@v4
         with:
           name: mysterytoon-persian-audio
           path: artifacts/audio/*.wav
+          if-no-files-found: error
+          retention-days: 7
+
+      - name: Upload generated images
+        uses: actions/upload-artifact@v4
+        with:
+          name: mysterytoon-story-images
+          path: artifacts/images/*
           if-no-files-found: error
           retention-days: 7
