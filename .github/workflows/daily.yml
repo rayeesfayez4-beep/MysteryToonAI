@@ -1,0 +1,70 @@
+name: MysteryToon daily story, voice, 30 images and 3 videos
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "30 5 * * *"
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+      - name: Install Persian font
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y fonts-noto-core
+          fc-cache -f
+      - name: Generate one connected story with three parts
+        run: python pipeline/generate_daily.py
+      - name: Save story package
+        run: |
+          git config user.name "mysterytoon-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add artifacts/story_queue.json
+          git diff --cached --quiet || git commit -m "Generate one daily three-part mystery story"
+          git push
+      - name: Generate three Ganji voice tracks
+        run: python pipeline/generate_voice.py --all --length-scale 1.18
+      - name: Generate 30 story-matched scene images
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: python pipeline/generate_images.py --all
+      - name: Render three vertical videos with Persian subtitles
+        run: python pipeline/generate_video.py --all
+      - name: Upload final videos
+        uses: actions/upload-artifact@v4
+        with:
+          name: mysterytoon-final-videos
+          path: artifacts/videos/*.mp4
+          if-no-files-found: error
+          retention-days: 7
+      - name: Upload generated scene images
+        uses: actions/upload-artifact@v4
+        with:
+          name: mysterytoon-story-images
+          path: artifacts/images/*
+          if-no-files-found: error
+          retention-days: 7
+      - name: Upload voice tracks
+        uses: actions/upload-artifact@v4
+        with:
+          name: mysterytoon-persian-audio
+          path: artifacts/audio/*.wav
+          if-no-files-found: error
+          retention-days: 7
