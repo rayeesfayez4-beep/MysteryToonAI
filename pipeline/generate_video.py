@@ -36,8 +36,14 @@ def load_font(size: int) -> ImageFont.FreeTypeFont:
     raise RuntimeError("Persian font not found. Ensure the workflow installs fonts-noto-core.")
 
 
+# arabic-reshaper 3.x expects configuration when creating the reshaper,
+# then exactly one text argument when calling reshape().
+ARABIC_RESHAPER = arabic_reshaper.ArabicReshaper(
+    configuration={"delete_harakat": False, "support_ligatures": True}
+)
+
 def rtl(text: str) -> str:
-    return get_display(arabic_reshaper.reshape(text, {"delete_harakat": False, "support_ligatures": True}))
+    return get_display(ARABIC_RESHAPER.reshape(text))
 
 
 def audio_duration(path: Path) -> float:
