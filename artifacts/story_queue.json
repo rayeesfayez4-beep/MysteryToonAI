@@ -112,6 +112,83 @@
           "status": "ready-for-production"
         }
       ]
+    },
+    {
+      "id": "baf516be84",
+      "date_utc": "2026-12-12",
+      "created_at": "2026-12-12T06:50:40+00:00",
+      "title": "تماس از فردای مرگ",
+      "character": "مردی به نام نوید با موهای مشکی، پیراهن تیره و گوشی قدیمی",
+      "language": "fa-AF",
+      "status": "ready-for-production",
+      "parts": [
+        {
+          "id": "baf516be84-p1",
+          "part_number": 1,
+          "title": "تماس ناشناس",
+          "hook": "گوشی خاموش نوید زنگ خورد؛ تماس از شماره خودش بود، اما برای فردا.",
+          "narration": "نوید گوشی قدیمی پدرش را در انباری پیدا کرد. سیم‌کارت نداشت و سال‌ها خاموش بود؛ با این حال نیمه‌شب روشن شد. تماس را جواب داد. صدای خودش گفت: فردا به ایستگاه نرو. نوید خندید و قطع کرد. چند ثانیه بعد تصویری رسید؛ خودش را در انتهای سکوی قطار نشان می‌داد. ساعت عکس، فردا بود. نوید تصویر را بزرگ کرد و مردی را پشت سر خودش دید.",
+          "cliffhanger": "مرد صورت نداشت و مستقیم به دوربین نگاه می‌کرد.",
+          "image_prompts": [
+            "establishing wide shot showing the location and atmosphere. Story beat: نوید گوشی قدیمی پدرش را در انباری پیدا کرد.. Episode: تماس ناشناس. Main character appearance must remain identical: مردی به نام نوید با موهای مشکی، پیراهن تیره و گوشی قدیمی. Persian supernatural mystery atmosphere, coherent realistic 3D animated film still, vertical portrait composition, cinematic lighting, no text, no letters, no logo.",
+            "medium shot of the main character entering or exploring the scene. Story beat: سیم‌کارت نداشت و سال‌ها خاموش بود؛ با این حال نیمه‌شب روشن شد.. Episode: تماس ناشناس. Main character appearance must remain identical: مردی به نام نوید با موهای مشکی، پیراهن تیره و گوشی قدیمی. Persian supernatural mystery atmosphere, coherent realistic 3D animated film still, vertical portrait composition, cinematic lighting, no text, no letters, no logo.",
+            "close-up of the character's worried expression. Story beat: تماس را جواب داد.. Episode: تماس ناشناس. Main character appearance must remain identical: مردی به نام نوید با موهای مشکی، پیراهن تیره و گوشی قدیمی. Persian supernatural mystery atmosphere, coherent realistic 3D animated film still, vertical portrait composition, cinematic lighting, no text, no letters, no logo.",
+            "important story object shown clearly in cinematic close-up. Story beat: صدای خودش گفت: فردا به ایستگاه نرو.. Episode: تماس ناشناس. Main character appearance must remain identical: مردی به نام نوید با موهای مشکی، پیراهن تیره و گوشی قدیمی. Persian supernatural mystery atmosphere, coherent realistic 3D animated film still, vertical portrait composition, cinematic lighting, no text, no letters, no logo.",
+            "over-the-shoulder view toward the mysterious location. Story beat: نوید خندید و قطع کرد.. Episode: تماس ناشناس. Main character appearance must remain identical: مردی به نام نوید با موهای مشکی، پیراهن تیره و گوشی قدیمی. Persian supernatural mystery atmosphere, coherent realistic 3D animated film still, vertical portrait composition, cinematic lighting, no text, no letters, no logo.",
+            "low-angle view emphasizing the unsettling environment. Story beat: چند ثانیه بعد تصویری رسید؛ خودش را در انتهای سکوی قطار نشان می‌داد.. Episode: تماس ناشناس. Main character appearance must remain identical: مردی به نام نوید با موهای مشکی، پیراهن تیره و گوشی قدیمی. Persian supernatural mystery atmosphere, coherent realistic 3D animated film still, vertical portrait composition, cinematic lighting, no text, no letters, no logo.",
+            "subtle supernatural clue appearing in the background. Story beat: ساعت عکس، فردا بود.. Episode: تماس ناشناس. Main character appearance must remain identical: مردی به نام نوید با موهای مشکی، پیراهن تیره و گوشی قدیمی. Persian supernatural mystery atmosphere, coherent realistic 3D animated film still, vertical portrait composition, cinematic lighting, no text, no letters, no logo.",
+            "the character reacting to a strange sound or discovery. Story beat: نوید تصویر را بزرگ کرد و مردی را پشت سر خودش دید.. Episode: تماس ناشناس. Main character appearance must remain identical: مردی به نام نوید با موهای مشکی، پیراهن تیره و گوشی قدیمی. Persian supernatural mystery atmosphere, coherent realistic 3D animated film still, vertical portrait composition, cinematic lighting, no text, no letters, no logo.",
+            "dramatic reveal connected to the episode's cliffhanger. Story beat: نوید تصویر را بزرگ کرد و مردی را پشت سر خودش دید.. Episode: تماس ناشناس. Main character appearance must remain identical: مردی به نام نوید با موهای مشکی، پیراهن تیره و گوشی قدیمی. Persian supernatural mystery atmosphere, coherent realistic 3D animated film still, vertical portrait composition, cinematic lighting, no text, no letters, no logo.",
+            "final suspenseful cinematic frame that leads into the next episode. Story beat: نوید تصویر را بزرگ کرد و مردی را پشت سر خودش دید.. Episode: تماس ناشناس. Main character appearance must remain identical: مردی به نام نوید با موهای مشکی، پیراهن تیره و گوشی قدیمی. Persian supernatural mystery atmosphere, coherent realistic 3D animated film still, vertical portrait composition, cinematic lighting, no text, no letters, no logo."
+          ],
+          "target_duration_seconds": 45,
+          "status": "ready-for-production"
+        },
+        {
+          "id": "baf516be84-p2",
+          "part_number": 2,
+          "title": "ایستگاه خالی",
+          "hook": "نوید به ایستگاه نرفت؛ اما صدای قطار از داخل خانه بلند شد.",
+          "narration": "تمام روز تلاش کرد تماس را فراموش کند. شب، سوت قطار از آشپزخانه آمد. چراغ‌ها خاموش شدند و گوشی دوباره زنگ خورد. صدای خودش گفت: تو نرفتی، پس او به خانه می‌آید. نوید در را قفل کرد. صدای چرخ‌های چمدان در راهرو پیچید. سه ضربه آرام به در خورد. از سوراخ در نگاه کرد؛ راهرو خالی بود، اما آینه انتهای آن مردی را نشان می‌داد.",
+          "cliffhanger": "مرد در آینه لبخند زد؛ نوید اصلاً لبخند نمی‌زد.",
+          "image_prompts": [
+            "establishing wide shot showing the location and atmosphere. Story beat: تمام روز تلاش کرد تماس را فراموش کند.. Episode: ایستگاه خالی. Main character appearance must remain identical: مردی به نام نوید با موهای مشکی، پیراهن تیره و گوشی قدیمی. Persian supernatural mystery atmosphere, coherent realistic 3D animated film still, vertical portrait composition, cinematic lighting, no text, no letters, no logo.",
+            "medium shot of the main character entering or exploring the scene. Story beat: شب، سوت قطار از آشپزخانه آمد.. Episode: ایستگاه خالی. Main character appearance must remain identical: مردی به نام نوید با موهای مشکی، پیراهن تیره و گوشی قدیمی. Persian supernatural mystery atmosphere, coherent realistic 3D animated film still, vertical portrait composition, cinematic lighting, no text, no letters, no logo.",
+            "close-up of the character's worried expression. Story beat: چراغ‌ها خاموش شدند و گوشی دوباره زنگ خورد.. Episode: ایستگاه خالی. Main character appearance must remain identical: مردی به نام نوید با موهای مشکی، پیراهن تیره و گوشی قدیمی. Persian supernatural mystery atmosphere, coherent realistic 3D animated film still, vertical portrait composition, cinematic lighting, no text, no letters, no logo.",
+            "important story object shown clearly in cinematic close-up. Story beat: صدای خودش گفت: تو نرفتی، پس او به خانه می‌آید.. Episode: ایستگاه خالی. Main character appearance must remain identical: مردی به نام نوید با موهای مشکی، پیراهن تیره و گوشی قدیمی. Persian supernatural mystery atmosphere, coherent realistic 3D animated film still, vertical portrait composition, cinematic lighting, no text, no letters, no logo.",
+            "over-the-shoulder view toward the mysterious location. Story beat: نوید در را قفل کرد.. Episode: ایستگاه خالی. Main character appearance must remain identical: مردی به نام نوید با موهای مشکی، پیراهن تیره و گوشی قدیمی. Persian supernatural mystery atmosphere, coherent realistic 3D animated film still, vertical portrait composition, cinematic lighting, no text, no letters, no logo.",
+            "low-angle view emphasizing the unsettling environment. Story beat: صدای چرخ‌های چمدان در راهرو پیچید.. Episode: ایستگاه خالی. Main character appearance must remain identical: مردی به نام نوید با موهای مشکی، پیراهن تیره و گوشی قدیمی. Persian supernatural mystery atmosphere, coherent realistic 3D animated film still, vertical portrait composition, cinematic lighting, no text, no letters, no logo.",
+            "subtle supernatural clue appearing in the background. Story beat: سه ضربه آرام به در خورد.. Episode: ایستگاه خالی. Main character appearance must remain identical: مردی به نام نوید با موهای مشکی، پیراهن تیره و گوشی قدیمی. Persian supernatural mystery atmosphere, coherent realistic 3D animated film still, vertical portrait composition, cinematic lighting, no text, no letters, no logo.",
+            "the character reacting to a strange sound or discovery. Story beat: از سوراخ در نگاه کرد؛ راهرو خالی بود، اما آینه انتهای آن مردی را نشان می‌داد.. Episode: ایستگاه خالی. Main character appearance must remain identical: مردی به نام نوید با موهای مشکی، پیراهن تیره و گوشی قدیمی. Persian supernatural mystery atmosphere, coherent realistic 3D animated film still, vertical portrait composition, cinematic lighting, no text, no letters, no logo.",
+            "dramatic reveal connected to the episode's cliffhanger. Story beat: از سوراخ در نگاه کرد؛ راهرو خالی بود، اما آینه انتهای آن مردی را نشان می‌داد.. Episode: ایستگاه خالی. Main character appearance must remain identical: مردی به نام نوید با موهای مشکی، پیراهن تیره و گوشی قدیمی. Persian supernatural mystery atmosphere, coherent realistic 3D animated film still, vertical portrait composition, cinematic lighting, no text, no letters, no logo.",
+            "final suspenseful cinematic frame that leads into the next episode. Story beat: از سوراخ در نگاه کرد؛ راهرو خالی بود، اما آینه انتهای آن مردی را نشان می‌داد.. Episode: ایستگاه خالی. Main character appearance must remain identical: مردی به نام نوید با موهای مشکی، پیراهن تیره و گوشی قدیمی. Persian supernatural mystery atmosphere, coherent realistic 3D animated film still, vertical portrait composition, cinematic lighting, no text, no letters, no logo."
+          ],
+          "target_duration_seconds": 45,
+          "status": "ready-for-production"
+        },
+        {
+          "id": "baf516be84-p3",
+          "part_number": 3,
+          "title": "مسافر آخر",
+          "hook": "نوید فهمید تماس از آینده نبود؛ از نسخه‌ای می‌آمد که جای او را می‌خواست.",
+          "narration": "او گوشی را به آینه نزدیک کرد. صدا گفت: فقط یک نفر از این خانه بیرون می‌رود. تصویر داخل آینه دستش را روی شیشه گذاشت و سطح آن موج برداشت. شمارش معکوس روی گوشی آغاز شد. نوید با صندلی آینه را شکست. همه‌چیز ساکت شد. صبح، خانه خالی بود و فقط گوشی روی میز مانده بود. تماس تازه‌ای ثبت شده بود؛ با زمان فردا و نام یک نفر دیگر.",
+          "cliffhanger": "آن نام، نام کسی بود که همین حالا این داستان را می‌خواند.",
+          "image_prompts": [
+            "establishing wide shot showing the location and atmosphere. Story beat: او گوشی را به آینه نزدیک کرد.. Episode: مسافر آخر. Main character appearance must remain identical: مردی به نام نوید با موهای مشکی، پیراهن تیره و گوشی قدیمی. Persian supernatural mystery atmosphere, coherent realistic 3D animated film still, vertical portrait composition, cinematic lighting, no text, no letters, no logo.",
+            "medium shot of the main character entering or exploring the scene. Story beat: صدا گفت: فقط یک نفر از این خانه بیرون می‌رود.. Episode: مسافر آخر. Main character appearance must remain identical: مردی به نام نوید با موهای مشکی، پیراهن تیره و گوشی قدیمی. Persian supernatural mystery atmosphere, coherent realistic 3D animated film still, vertical portrait composition, cinematic lighting, no text, no letters, no logo.",
+            "close-up of the character's worried expression. Story beat: تصویر داخل آینه دستش را روی شیشه گذاشت و سطح آن موج برداشت.. Episode: مسافر آخر. Main character appearance must remain identical: مردی به نام نوید با موهای مشکی، پیراهن تیره و گوشی قدیمی. Persian supernatural mystery atmosphere, coherent realistic 3D animated film still, vertical portrait composition, cinematic lighting, no text, no letters, no logo.",
+            "important story object shown clearly in cinematic close-up. Story beat: شمارش معکوس روی گوشی آغاز شد.. Episode: مسافر آخر. Main character appearance must remain identical: مردی به نام نوید با موهای مشکی، پیراهن تیره و گوشی قدیمی. Persian supernatural mystery atmosphere, coherent realistic 3D animated film still, vertical portrait composition, cinematic lighting, no text, no letters, no logo.",
+            "over-the-shoulder view toward the mysterious location. Story beat: نوید با صندلی آینه را شکست.. Episode: مسافر آخر. Main character appearance must remain identical: مردی به نام نوید با موهای مشکی، پیراهن تیره و گوشی قدیمی. Persian supernatural mystery atmosphere, coherent realistic 3D animated film still, vertical portrait composition, cinematic lighting, no text, no letters, no logo.",
+            "low-angle view emphasizing the unsettling environment. Story beat: همه‌چیز ساکت شد.. Episode: مسافر آخر. Main character appearance must remain identical: مردی به نام نوید با موهای مشکی، پیراهن تیره و گوشی قدیمی. Persian supernatural mystery atmosphere, coherent realistic 3D animated film still, vertical portrait composition, cinematic lighting, no text, no letters, no logo.",
+            "subtle supernatural clue appearing in the background. Story beat: صبح، خانه خالی بود و فقط گوشی روی میز مانده بود.. Episode: مسافر آخر. Main character appearance must remain identical: مردی به نام نوید با موهای مشکی، پیراهن تیره و گوشی قدیمی. Persian supernatural mystery atmosphere, coherent realistic 3D animated film still, vertical portrait composition, cinematic lighting, no text, no letters, no logo.",
+            "the character reacting to a strange sound or discovery. Story beat: تماس تازه‌ای ثبت شده بود؛ با زمان فردا و نام یک نفر دیگر.. Episode: مسافر آخر. Main character appearance must remain identical: مردی به نام نوید با موهای مشکی، پیراهن تیره و گوشی قدیمی. Persian supernatural mystery atmosphere, coherent realistic 3D animated film still, vertical portrait composition, cinematic lighting, no text, no letters, no logo.",
+            "dramatic reveal connected to the episode's cliffhanger. Story beat: تماس تازه‌ای ثبت شده بود؛ با زمان فردا و نام یک نفر دیگر.. Episode: مسافر آخر. Main character appearance must remain identical: مردی به نام نوید با موهای مشکی، پیراهن تیره و گوشی قدیمی. Persian supernatural mystery atmosphere, coherent realistic 3D animated film still, vertical portrait composition, cinematic lighting, no text, no letters, no logo.",
+            "final suspenseful cinematic frame that leads into the next episode. Story beat: تماس تازه‌ای ثبت شده بود؛ با زمان فردا و نام یک نفر دیگر.. Episode: مسافر آخر. Main character appearance must remain identical: مردی به نام نوید با موهای مشکی، پیراهن تیره و گوشی قدیمی. Persian supernatural mystery atmosphere, coherent realistic 3D animated film still, vertical portrait composition, cinematic lighting, no text, no letters, no logo."
+          ],
+          "target_duration_seconds": 45,
+          "status": "ready-for-production"
+        }
+      ]
     }
   ],
   "notice": "One connected Persian mystery story per UTC day; three continuous episodes; ten images per episode."
