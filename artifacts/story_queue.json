@@ -189,6 +189,83 @@
           "status": "ready-for-production"
         }
       ]
+    },
+    {
+      "id": "071a6a0414",
+      "date_utc": "2026-12-13",
+      "created_at": "2026-12-13T03:46:37+00:00",
+      "title": "اتاق سیزده؛ مهمانی که هرگز نرفت",
+      "character": "مرد جوانی به نام امین، با موهای مشکی کوتاه، پالتوی خاکستری و چهره‌ای خسته",
+      "language": "fa-AF",
+      "status": "ready-for-production",
+      "parts": [
+        {
+          "id": "071a6a0414-p1",
+          "part_number": 1,
+          "title": "کلید اتاق سیزده",
+          "hook": "از زیرزمین خانه مادربزرگ، لیلا صدای مادر مرده‌اش را شنید.",
+          "narration": "خانه سال‌ها خالی بود. نیمه‌شب صدای نفس عمیقی آمد. صبح، روی در خراش‌های تازه دید. همسایه هشدار داد: در را باز نکن؛ چیزی آن پایین صدای آدم‌ها را یاد می‌گیرد. لیلا باور نکرد. شب بعد چراغ‌قوه برداشت و پایین رفت. پشت در تاریک، مادرش دوباره او را صدا زد. لیلا دستگیره را چرخاند؛ همان لحظه صدای سه ضربه از پشت سرش بلند شد.",
+          "cliffhanger": "اما در راهرو، هیچ‌کس نبود.",
+          "image_prompts": [
+            "establishing wide shot showing the location and atmosphere. Story beat: خانه سال‌ها خالی بود.. Episode: کلید اتاق سیزده. Main character appearance must remain identical: مرد جوانی به نام امین، با موهای مشکی کوتاه، پالتوی خاکستری و چهره‌ای خسته. Persian supernatural mystery atmosphere, coherent realistic 3D animated film still, vertical portrait composition, cinematic lighting, no text, no letters, no logo.",
+            "medium shot of the main character entering or exploring the scene. Story beat: نیمه‌شب صدای نفس عمیقی آمد.. Episode: کلید اتاق سیزده. Main character appearance must remain identical: مرد جوانی به نام امین، با موهای مشکی کوتاه، پالتوی خاکستری و چهره‌ای خسته. Persian supernatural mystery atmosphere, coherent realistic 3D animated film still, vertical portrait composition, cinematic lighting, no text, no letters, no logo.",
+            "close-up of the character's worried expression. Story beat: صبح، روی در خراش‌های تازه دید.. Episode: کلید اتاق سیزده. Main character appearance must remain identical: مرد جوانی به نام امین، با موهای مشکی کوتاه، پالتوی خاکستری و چهره‌ای خسته. Persian supernatural mystery atmosphere, coherent realistic 3D animated film still, vertical portrait composition, cinematic lighting, no text, no letters, no logo.",
+            "important story object shown clearly in cinematic close-up. Story beat: همسایه هشدار داد: در را باز نکن؛ چیزی آن پایین صدای آدم‌ها را یاد می‌گیرد.. Episode: کلید اتاق سیزده. Main character appearance must remain identical: مرد جوانی به نام امین، با موهای مشکی کوتاه، پالتوی خاکستری و چهره‌ای خسته. Persian supernatural mystery atmosphere, coherent realistic 3D animated film still, vertical portrait composition, cinematic lighting, no text, no letters, no logo.",
+            "over-the-shoulder view toward the mysterious location. Story beat: لیلا باور نکرد.. Episode: کلید اتاق سیزده. Main character appearance must remain identical: مرد جوانی به نام امین، با موهای مشکی کوتاه، پالتوی خاکستری و چهره‌ای خسته. Persian supernatural mystery atmosphere, coherent realistic 3D animated film still, vertical portrait composition, cinematic lighting, no text, no letters, no logo.",
+            "low-angle view emphasizing the unsettling environment. Story beat: شب بعد چراغ‌قوه برداشت و پایین رفت.. Episode: کلید اتاق سیزده. Main character appearance must remain identical: مرد جوانی به نام امین، با موهای مشکی کوتاه، پالتوی خاکستری و چهره‌ای خسته. Persian supernatural mystery atmosphere, coherent realistic 3D animated film still, vertical portrait composition, cinematic lighting, no text, no letters, no logo.",
+            "subtle supernatural clue appearing in the background. Story beat: پشت در تاریک، مادرش دوباره او را صدا زد.. Episode: کلید اتاق سیزده. Main character appearance must remain identical: مرد جوانی به نام امین، با موهای مشکی کوتاه، پالتوی خاکستری و چهره‌ای خسته. Persian supernatural mystery atmosphere, coherent realistic 3D animated film still, vertical portrait composition, cinematic lighting, no text, no letters, no logo.",
+            "the character reacting to a strange sound or discovery. Story beat: لیلا دستگیره را چرخاند؛ همان لحظه صدای سه ضربه از پشت سرش بلند شد.. Episode: کلید اتاق سیزده. Main character appearance must remain identical: مرد جوانی به نام امین، با موهای مشکی کوتاه، پالتوی خاکستری و چهره‌ای خسته. Persian supernatural mystery atmosphere, coherent realistic 3D animated film still, vertical portrait composition, cinematic lighting, no text, no letters, no logo.",
+            "dramatic reveal connected to the episode's cliffhanger. Story beat: لیلا دستگیره را چرخاند؛ همان لحظه صدای سه ضربه از پشت سرش بلند شد.. Episode: کلید اتاق سیزده. Main character appearance must remain identical: مرد جوانی به نام امین، با موهای مشکی کوتاه، پالتوی خاکستری و چهره‌ای خسته. Persian supernatural mystery atmosphere, coherent realistic 3D animated film still, vertical portrait composition, cinematic lighting, no text, no letters, no logo.",
+            "final suspenseful cinematic frame that leads into the next episode. Story beat: لیلا دستگیره را چرخاند؛ همان لحظه صدای سه ضربه از پشت سرش بلند شد.. Episode: کلید اتاق سیزده. Main character appearance must remain identical: مرد جوانی به نام امین، با موهای مشکی کوتاه، پالتوی خاکستری و چهره‌ای خسته. Persian supernatural mystery atmosphere, coherent realistic 3D animated film still, vertical portrait composition, cinematic lighting, no text, no letters, no logo."
+          ],
+          "target_duration_seconds": 45,
+          "status": "ready-for-production"
+        },
+        {
+          "id": "071a6a0414-p2",
+          "part_number": 2,
+          "title": "صدایی پشت دیوار",
+          "hook": "پشت در زیرزمین، اتاقی بود که در نقشه خانه وجود نداشت.",
+          "narration": "لیلا در را باز کرد و از پله‌های باریک پایین رفت. اتاقی بدون پنجره روبه‌رویش بود؛ دیوارها پر از عکس‌های خودش بودند، از کودکی تا همین هفته. ناگهان ضبط‌صوتی روشن شد. صدای خود لیلا گفت: اگر صدایم را شنیدی، پشت سرت را نگاه نکن. چراغ‌قوه لرزید. سایه‌ای بلند روی دیوار افتاد. لیلا برگشت، اما کسی را ندید. بعد صدای قدم‌ها درست پشت گوشش پیچید.",
+          "cliffhanger": "ضبط‌صوت این بار با صدای مادرش گفت: دیر رسیدی.",
+          "image_prompts": [
+            "establishing wide shot showing the location and atmosphere. Story beat: لیلا در را باز کرد و از پله‌های باریک پایین رفت.. Episode: صدایی پشت دیوار. Main character appearance must remain identical: مرد جوانی به نام امین، با موهای مشکی کوتاه، پالتوی خاکستری و چهره‌ای خسته. Persian supernatural mystery atmosphere, coherent realistic 3D animated film still, vertical portrait composition, cinematic lighting, no text, no letters, no logo.",
+            "medium shot of the main character entering or exploring the scene. Story beat: اتاقی بدون پنجره روبه‌رویش بود؛ دیوارها پر از عکس‌های خودش بودند، از کودکی تا همین هفته.. Episode: صدایی پشت دیوار. Main character appearance must remain identical: مرد جوانی به نام امین، با موهای مشکی کوتاه، پالتوی خاکستری و چهره‌ای خسته. Persian supernatural mystery atmosphere, coherent realistic 3D animated film still, vertical portrait composition, cinematic lighting, no text, no letters, no logo.",
+            "close-up of the character's worried expression. Story beat: ناگهان ضبط‌صوتی روشن شد.. Episode: صدایی پشت دیوار. Main character appearance must remain identical: مرد جوانی به نام امین، با موهای مشکی کوتاه، پالتوی خاکستری و چهره‌ای خسته. Persian supernatural mystery atmosphere, coherent realistic 3D animated film still, vertical portrait composition, cinematic lighting, no text, no letters, no logo.",
+            "important story object shown clearly in cinematic close-up. Story beat: صدای خود لیلا گفت: اگر صدایم را شنیدی، پشت سرت را نگاه نکن.. Episode: صدایی پشت دیوار. Main character appearance must remain identical: مرد جوانی به نام امین، با موهای مشکی کوتاه، پالتوی خاکستری و چهره‌ای خسته. Persian supernatural mystery atmosphere, coherent realistic 3D animated film still, vertical portrait composition, cinematic lighting, no text, no letters, no logo.",
+            "over-the-shoulder view toward the mysterious location. Story beat: چراغ‌قوه لرزید.. Episode: صدایی پشت دیوار. Main character appearance must remain identical: مرد جوانی به نام امین، با موهای مشکی کوتاه، پالتوی خاکستری و چهره‌ای خسته. Persian supernatural mystery atmosphere, coherent realistic 3D animated film still, vertical portrait composition, cinematic lighting, no text, no letters, no logo.",
+            "low-angle view emphasizing the unsettling environment. Story beat: سایه‌ای بلند روی دیوار افتاد.. Episode: صدایی پشت دیوار. Main character appearance must remain identical: مرد جوانی به نام امین، با موهای مشکی کوتاه، پالتوی خاکستری و چهره‌ای خسته. Persian supernatural mystery atmosphere, coherent realistic 3D animated film still, vertical portrait composition, cinematic lighting, no text, no letters, no logo.",
+            "subtle supernatural clue appearing in the background. Story beat: لیلا برگشت، اما کسی را ندید.. Episode: صدایی پشت دیوار. Main character appearance must remain identical: مرد جوانی به نام امین، با موهای مشکی کوتاه، پالتوی خاکستری و چهره‌ای خسته. Persian supernatural mystery atmosphere, coherent realistic 3D animated film still, vertical portrait composition, cinematic lighting, no text, no letters, no logo.",
+            "the character reacting to a strange sound or discovery. Story beat: بعد صدای قدم‌ها درست پشت گوشش پیچید.. Episode: صدایی پشت دیوار. Main character appearance must remain identical: مرد جوانی به نام امین، با موهای مشکی کوتاه، پالتوی خاکستری و چهره‌ای خسته. Persian supernatural mystery atmosphere, coherent realistic 3D animated film still, vertical portrait composition, cinematic lighting, no text, no letters, no logo.",
+            "dramatic reveal connected to the episode's cliffhanger. Story beat: بعد صدای قدم‌ها درست پشت گوشش پیچید.. Episode: صدایی پشت دیوار. Main character appearance must remain identical: مرد جوانی به نام امین، با موهای مشکی کوتاه، پالتوی خاکستری و چهره‌ای خسته. Persian supernatural mystery atmosphere, coherent realistic 3D animated film still, vertical portrait composition, cinematic lighting, no text, no letters, no logo.",
+            "final suspenseful cinematic frame that leads into the next episode. Story beat: بعد صدای قدم‌ها درست پشت گوشش پیچید.. Episode: صدایی پشت دیوار. Main character appearance must remain identical: مرد جوانی به نام امین، با موهای مشکی کوتاه، پالتوی خاکستری و چهره‌ای خسته. Persian supernatural mystery atmosphere, coherent realistic 3D animated film still, vertical portrait composition, cinematic lighting, no text, no letters, no logo."
+          ],
+          "target_duration_seconds": 45,
+          "status": "ready-for-production"
+        },
+        {
+          "id": "071a6a0414-p3",
+          "part_number": 3,
+          "title": "مهمان قدیمی",
+          "hook": "لیلا فهمید خانه آدم‌ها را نمی‌ترساند؛ آن‌ها را در خود نگه می‌دارد.",
+          "narration": "او به طرف پله‌ها دوید، اما راه خروج ناپدید شده بود. دیوارها مثل سینه‌ای زنده بالا و پایین می‌رفتند. صدای مادربزرگ گفت: یکی باید جای من بماند. لیلا آینه کوچکش را روبه‌روی سایه گرفت؛ سایه در آینه دیده نمی‌شد. او آینه را شکست. نفس‌های خانه قطع شد و دری باریک باز شد. لیلا بیرون دوید و تا صبح به عقب نگاه نکرد.",
+          "cliffhanger": "اما صبح، عکسی تازه از او در همان زیرزمین روی گوشی‌اش ظاهر شد.",
+          "image_prompts": [
+            "establishing wide shot showing the location and atmosphere. Story beat: او به طرف پله‌ها دوید، اما راه خروج ناپدید شده بود.. Episode: مهمان قدیمی. Main character appearance must remain identical: مرد جوانی به نام امین، با موهای مشکی کوتاه، پالتوی خاکستری و چهره‌ای خسته. Persian supernatural mystery atmosphere, coherent realistic 3D animated film still, vertical portrait composition, cinematic lighting, no text, no letters, no logo.",
+            "medium shot of the main character entering or exploring the scene. Story beat: دیوارها مثل سینه‌ای زنده بالا و پایین می‌رفتند.. Episode: مهمان قدیمی. Main character appearance must remain identical: مرد جوانی به نام امین، با موهای مشکی کوتاه، پالتوی خاکستری و چهره‌ای خسته. Persian supernatural mystery atmosphere, coherent realistic 3D animated film still, vertical portrait composition, cinematic lighting, no text, no letters, no logo.",
+            "close-up of the character's worried expression. Story beat: صدای مادربزرگ گفت: یکی باید جای من بماند.. Episode: مهمان قدیمی. Main character appearance must remain identical: مرد جوانی به نام امین، با موهای مشکی کوتاه، پالتوی خاکستری و چهره‌ای خسته. Persian supernatural mystery atmosphere, coherent realistic 3D animated film still, vertical portrait composition, cinematic lighting, no text, no letters, no logo.",
+            "important story object shown clearly in cinematic close-up. Story beat: لیلا آینه کوچکش را روبه‌روی سایه گرفت؛ سایه در آینه دیده نمی‌شد.. Episode: مهمان قدیمی. Main character appearance must remain identical: مرد جوانی به نام امین، با موهای مشکی کوتاه، پالتوی خاکستری و چهره‌ای خسته. Persian supernatural mystery atmosphere, coherent realistic 3D animated film still, vertical portrait composition, cinematic lighting, no text, no letters, no logo.",
+            "over-the-shoulder view toward the mysterious location. Story beat: او آینه را شکست.. Episode: مهمان قدیمی. Main character appearance must remain identical: مرد جوانی به نام امین، با موهای مشکی کوتاه، پالتوی خاکستری و چهره‌ای خسته. Persian supernatural mystery atmosphere, coherent realistic 3D animated film still, vertical portrait composition, cinematic lighting, no text, no letters, no logo.",
+            "low-angle view emphasizing the unsettling environment. Story beat: نفس‌های خانه قطع شد و دری باریک باز شد.. Episode: مهمان قدیمی. Main character appearance must remain identical: مرد جوانی به نام امین، با موهای مشکی کوتاه، پالتوی خاکستری و چهره‌ای خسته. Persian supernatural mystery atmosphere, coherent realistic 3D animated film still, vertical portrait composition, cinematic lighting, no text, no letters, no logo.",
+            "subtle supernatural clue appearing in the background. Story beat: لیلا بیرون دوید و تا صبح به عقب نگاه نکرد.. Episode: مهمان قدیمی. Main character appearance must remain identical: مرد جوانی به نام امین، با موهای مشکی کوتاه، پالتوی خاکستری و چهره‌ای خسته. Persian supernatural mystery atmosphere, coherent realistic 3D animated film still, vertical portrait composition, cinematic lighting, no text, no letters, no logo.",
+            "the character reacting to a strange sound or discovery. Story beat: لیلا بیرون دوید و تا صبح به عقب نگاه نکرد.. Episode: مهمان قدیمی. Main character appearance must remain identical: مرد جوانی به نام امین، با موهای مشکی کوتاه، پالتوی خاکستری و چهره‌ای خسته. Persian supernatural mystery atmosphere, coherent realistic 3D animated film still, vertical portrait composition, cinematic lighting, no text, no letters, no logo.",
+            "dramatic reveal connected to the episode's cliffhanger. Story beat: لیلا بیرون دوید و تا صبح به عقب نگاه نکرد.. Episode: مهمان قدیمی. Main character appearance must remain identical: مرد جوانی به نام امین، با موهای مشکی کوتاه، پالتوی خاکستری و چهره‌ای خسته. Persian supernatural mystery atmosphere, coherent realistic 3D animated film still, vertical portrait composition, cinematic lighting, no text, no letters, no logo.",
+            "final suspenseful cinematic frame that leads into the next episode. Story beat: لیلا بیرون دوید و تا صبح به عقب نگاه نکرد.. Episode: مهمان قدیمی. Main character appearance must remain identical: مرد جوانی به نام امین، با موهای مشکی کوتاه، پالتوی خاکستری و چهره‌ای خسته. Persian supernatural mystery atmosphere, coherent realistic 3D animated film still, vertical portrait composition, cinematic lighting, no text, no letters, no logo."
+          ],
+          "target_duration_seconds": 45,
+          "status": "ready-for-production"
+        }
+      ]
     }
   ],
   "notice": "One connected Persian mystery story per UTC day; three continuous episodes; ten images per episode."
