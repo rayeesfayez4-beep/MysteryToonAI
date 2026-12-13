@@ -1,0 +1,17 @@
+{
+  "stories_per_day": 1,
+  "parts_per_story": 3,
+  "images_per_part": 10,
+  "target_part_seconds": 90,
+  "resolution": "1080x1920",
+  "fps": 24,
+  "language": "fa-AF",
+  "voice": "fa_IR-ganji-medium",
+  "voice_style": "calm_slow_low_mysterious",
+  "subtitle_font": "Vazirmatn",
+  "subtitle_direction": "RTL",
+  "subtitle_timing": "sentence-level TTS timing",
+  "mode": "free_only",
+  "auto_publish": false,
+  "paid_services_allowed": false
+}
